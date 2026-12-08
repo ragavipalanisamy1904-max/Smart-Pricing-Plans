@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #172033;
+  --muted: #6b7280;
+  --purple: #6755e8;
+  --purple-dark: #5140ce;
+  --line: #e7e9f2;
+  --surface: #ffffff;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(135deg, #f3f2ff 0%, #f8faff 52%, #eef7ff 100%);
+}
+.page { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 68px 0 34px; }
+.hero { text-align: center; margin-bottom: 48px; }
+.eyebrow { color: var(--purple); font-size: 12px; font-weight: 800; letter-spacing: 2px; margin: 0 0 14px; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.12; margin: 0; letter-spacing: -1.5px; }
+.subtitle { color: var(--muted); margin: 14px 0 25px; font-size: 16px; }
+.billing-control { display: inline-flex; align-items: center; gap: 12px; color: #777d8c; font-size: 14px; font-weight: 600; }
+.billing-control span.selected { color: var(--ink); }
+.billing-control small { color: #15976c; font-size: 11px; margin-left: 4px; }
+.toggle { width: 48px; height: 27px; border: 0; border-radius: 30px; padding: 3px; background: var(--purple); cursor: pointer; transition: background .25s ease; }
+.toggle-knob { display: block; width: 21px; height: 21px; border-radius: 50%; background: white; transition: transform .25s ease; box-shadow: 0 1px 4px #25204a33; }
+.toggle[aria-checked="true"] .toggle-knob { transform: translateX(21px); }
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
+.plan-card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 30px 27px; box-shadow: 0 12px 35px #29345a0b; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.plan-card:hover { transform: translateY(-8px); box-shadow: 0 20px 45px #34306b1a; border-color: #c8c1ff; }
+.plan-card.popular { border: 2px solid var(--purple); padding: 29px 26px; box-shadow: 0 16px 42px #6755e81c; }
+.plan-card.popular:hover { box-shadow: 0 24px 48px #6755e82b; }
+.popular-badge, .value-badge { position: absolute; top: -13px; right: 22px; border-radius: 30px; padding: 7px 13px; font-size: 10px; font-weight: 800; letter-spacing: .8px; color: white; background: var(--purple); }
+.value-badge { background: #15976c; }
+.plan-top h2 { margin: 0 0 8px; font-size: 21px; }
+.plan-description { min-height: 42px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.price { display: flex; align-items: flex-start; margin-top: 24px; }
+.currency { font-size: 20px; font-weight: 700; margin: 7px 3px 0 0; }
+.amount { font-size: 48px; line-height: 1; font-weight: 800; letter-spacing: -2px; }
+.period { align-self: flex-end; color: var(--muted); font-size: 13px; margin: 0 0 5px 5px; }
+.billing-note { color: #9298a7; font-size: 11px; margin: 8px 0 22px; }
+.plan-button { display: block; text-align: center; text-decoration: none; border-radius: 9px; padding: 13px 12px; font-size: 13px; font-weight: 700; transition: background .2s ease, color .2s ease, transform .2s ease; }
+.plan-button:hover { transform: translateY(-2px); }
+.plan-button.primary { color: white; background: var(--purple); }
+.plan-button.primary:hover { background: var(--purple-dark); }
+.plan-button.secondary { color: var(--purple); border: 1px solid #d9d4ff; background: #faf9ff; }
+.plan-button.secondary:hover { background: #efedff; }
+.features { list-style: none; padding: 22px 0 0; margin: 22px 0 0; border-top: 1px solid var(--line); }
+.features li { font-size: 13px; color: #485064; margin: 0 0 14px; }
+.features li:first-child { margin-top: 0; }
+.features li.muted { color: #a2a6b1; }
+footer { text-align: center; color: #858b9b; font-size: 12px; margin-top: 32px; }
+
+@media (max-width: 850px) {
+  .page { padding-top: 48px; }
+  .pricing-grid { grid-template-columns: 1fr 1fr; max-width: 680px; margin: auto; }
+  .plan-card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .page { width: min(100% - 28px, 420px); padding-top: 38px; }
+  .hero { margin-bottom: 38px; }
+  .subtitle { font-size: 14px; }
+  .pricing-grid { grid-template-columns: 1fr; gap: 25px; }
+  .plan-card:last-child { grid-column: auto; }
+  .plan-card { padding: 27px 23px; }
+  .plan-card.popular { padding: 26px 22px; }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="pricing-style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">SIMPLE, TRANSPARENT PRICING</p>
+      <h1>Choose the plan that fits you</h1>
+      <p class="subtitle">Flexible plans for every stage of your journey.</p>
+
+      <div class="billing-control" aria-label="Billing period">
+        <span id="monthlyLabel" class="selected">Monthly</span>
+        <button class="toggle" id="billingToggle" type="button" role="switch" aria-checked="false" aria-label="Switch to yearly billing">
+          <span class="toggle-knob"></span>
+        </button>
+        <span id="yearlyLabel">Yearly <small>Save 20%</small></span>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="plan-card">
+        <div class="plan-top">
+          <h2>Starter</h2>
+          <p class="plan-description">For individuals getting started.</p>
+        </div>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="9" data-yearly="7">9</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button secondary" href="#get-started">Get Started</a>
+        <ul class="features">
+          <li>✓ 1 project</li>
+          <li>✓ Basic analytics</li>
+          <li>✓ Email support</li>
+          <li class="muted">— Team collaboration</li>
+        </ul>
+      </article>
+
+      <article class="plan-card popular">
+        <div class="popular-badge">MOST POPULAR</div>
+        <div class="plan-top">
+          <h2>Professional</h2>
+          <p class="plan-description">For growing teams and creators.</p>
+        </div>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="19" data-yearly="15">19</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button primary" href="#get-started">Choose Professional</a>
+        <ul class="features">
+          <li>✓ Unlimited projects</li>
+          <li>✓ Advanced analytics</li>
+          <li>✓ Priority support</li>
+          <li>✓ Team collaboration</li>
+        </ul>
+      </article>
+
+      <article class="plan-card best-value">
+        <div class="value-badge">BEST VALUE</div>
+        <div class="plan-top">
+          <h2>Business</h2>
+          <p class="plan-description">For businesses that need more.</p>
+        </div>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="39" data-yearly="31">39</span><span class="period">/ month</span></div>
+        <p class="billing-note">Billed monthly</p>
+        <a class="plan-button secondary" href="#get-started">Contact Sales</a>
+        <ul class="features">
+          <li>✓ Everything in Professional</li>
+          <li>✓ Custom reports</li>
+          <li>✓ Dedicated support</li>
+          <li>✓ Advanced security</li>
+        </ul>
+      </article>
+    </section>
+    <footer>All plans include a 7-day free trial. No credit card required.</footer>
+  </main>
+  <script src="pricing-script.js"></script>
+</body>
+</html>
